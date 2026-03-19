@@ -1,0 +1,8 @@
+{
+  "name": "plugin-dev",
+  "description": "插件开发工具包，提供创建 Agent、命令、钩子、MCP 集成和完整插件结构指导的各项技能",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "description": "Ralph Loop 插件停止钩子，用于自引用循环",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/stop-hook.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

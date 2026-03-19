@@ -1,0 +1,8 @@
+{
+  "name": "feature-dev",
+  "description": "全面的功能开发工作流，包含用于代码库探索、架构设计和质量审查的专用智能体",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  }
+}

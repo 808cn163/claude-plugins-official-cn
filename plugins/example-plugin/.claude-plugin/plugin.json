@@ -1,0 +1,8 @@
+{
+  "name": "example-plugin",
+  "description": "一个全面展示 Claude Code 所有扩展选项的示例插件，涵盖命令、Agent、技能、钩子和 MCP 服务器",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  }
+}

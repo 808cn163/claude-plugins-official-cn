@@ -1,0 +1,9 @@
+{
+  "name": "code-simplifier",
+  "version": "1.0.0",
+  "description": "在保留功能的前提下，对代码进行简化和优化，提升代码的清晰度、一致性与可维护性",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  }
+}

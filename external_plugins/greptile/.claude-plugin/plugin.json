@@ -1,0 +1,10 @@
+{
+  "name": "greptile",
+  "description": "适用于 GitHub 和 GitLab 的 AI 代码审查 Agent。直接在 Claude Code 中查看并解决 Greptile 的 PR 审查意见。",
+  "author": {
+    "name": "Greptile",
+    "url": "https://greptile.com"
+  },
+  "homepage": "https://greptile.com/docs",
+  "keywords": ["code-review", "pull-requests", "github", "gitlab", "ai"]
+}

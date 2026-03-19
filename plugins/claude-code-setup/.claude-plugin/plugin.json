@@ -1,0 +1,9 @@
+{
+  "name": "claude-code-setup",
+  "description": "分析代码库并推荐量身定制的 Claude Code 自动化方案，例如钩子、技能、MCP 服务器和子 Agent。",
+  "version": "1.0.0",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  }
+}

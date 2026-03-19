@@ -1,0 +1,8 @@
+{
+  "name": "pr-review-toolkit",
+  "description": "专注于注释、测试、错误处理、类型设计、代码质量和代码简化的全面 PR 审查代理集合",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  }
+}

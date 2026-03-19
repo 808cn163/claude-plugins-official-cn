@@ -1,0 +1,8 @@
+{
+  "name": "skill-creator",
+  "description": "创建新技能、改进现有技能并衡量技能性能。当用户希望从零创建技能、更新或优化现有技能、运行评估测试技能，或通过方差分析进行技能性能基准测试时使用。",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  }
+}

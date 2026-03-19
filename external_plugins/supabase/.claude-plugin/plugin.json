@@ -1,0 +1,7 @@
+{
+  "name": "supabase",
+  "description": "Supabase MCP 集成，支持数据库操作、身份验证、存储和实时订阅。直接管理您的 Supabase 项目、执行 SQL 查询并与后端交互。",
+  "author": {
+    "name": "Supabase"
+  }
+}

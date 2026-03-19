@@ -1,0 +1,8 @@
+{
+  "name": "explanatory-output-style",
+  "description": "添加关于实现选择和代码库模式的教育性见解（模拟已废弃的解释性输出风格）",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  }
+}

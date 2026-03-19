@@ -1,0 +1,110 @@
+{
+  "$schema": "https://claude.ai/schemas/marketplace.json",
+  "version": "1",
+  "plugins": [
+    {
+      "id": "asana",
+      "path": "external_plugins/asana",
+      "name": "Asana",
+      "description": "将 Claude 与 Asana 任务管理集成，可创建任务、更新项目并追踪工作进度",
+      "author": "Anthropic",
+      "categories": ["productivity", "project-management"]
+    },
+    {
+      "id": "context7",
+      "path": "external_plugins/context7",
+      "name": "Context7",
+      "description": "为主流库和框架提供最新文档，直接注入 Claude 的上下文",
+      "author": "Upstash",
+      "categories": ["documentation", "developer-tools"]
+    },
+    {
+      "id": "firebase",
+      "path": "external_plugins/firebase",
+      "name": "Firebase",
+      "description": "与 Firebase 服务交互，包括 Firestore、Authentication、Storage 等",
+      "author": "Google",
+      "categories": ["backend", "database", "cloud"]
+    },
+    {
+      "id": "github",
+      "path": "external_plugins/github",
+      "name": "GitHub",
+      "description": "管理 GitHub 仓库、议题、拉取请求及工作流",
+      "author": "Anthropic",
+      "categories": ["version-control", "developer-tools"]
+    },
+    {
+      "id": "gitlab",
+      "path": "external_plugins/gitlab",
+      "name": "GitLab",
+      "description": "与 GitLab 仓库、合并请求及 CI/CD 流水线交互",
+      "author": "Anthropic",
+      "categories": ["version-control", "devops"]
+    },
+    {
+      "id": "greptile",
+      "path": "external_plugins/greptile",
+      "name": "Greptile",
+      "description": "使用 Greptile 的 AI 驱动代码搜索，在大型代码库中快速定位答案",
+      "author": "Greptile",
+      "categories": ["code-search", "developer-tools"]
+    },
+    {
+      "id": "laravel-boost",
+      "path": "external_plugins/laravel-boost",
+      "name": "Laravel Boost",
+      "description": "Laravel PHP 框架专属技能与最佳实践，提升开发效率",
+      "author": "Anthropic",
+      "categories": ["framework", "php", "backend"]
+    },
+    {
+      "id": "linear",
+      "path": "external_plugins/linear",
+      "name": "Linear",
+      "description": "管理 Linear 议题、项目和工程团队工作流",
+      "author": "Linear",
+      "categories": ["project-management", "productivity"]
+    },
+    {
+      "id": "playwright",
+      "path": "external_plugins/playwright",
+      "name": "Playwright",
+      "description": "使用 Playwright 运行浏览器自动化测试和端到端测试",
+      "author": "Microsoft",
+      "categories": ["testing", "automation"]
+    },
+    {
+      "id": "serena",
+      "path": "external_plugins/serena",
+      "name": "Serena",
+      "description": "基于语言服务器协议的符号感知代码导航与编辑工具集",
+      "author": "Oraios AI",
+      "categories": ["developer-tools", "code-navigation"]
+    },
+    {
+      "id": "slack",
+      "path": "external_plugins/slack",
+      "name": "Slack",
+      "description": "与 Slack 频道、消息及工作区交互，实现团队通讯自动化",
+      "author": "Anthropic",
+      "categories": ["communication", "productivity"]
+    },
+    {
+      "id": "stripe",
+      "path": "external_plugins/stripe",
+      "name": "Stripe",
+      "description": "集成 Stripe 支付功能，管理客户、产品、订阅与支付",
+      "author": "Stripe",
+      "categories": ["payments", "fintech", "backend"]
+    },
+    {
+      "id": "supabase",
+      "path": "external_plugins/supabase",
+      "name": "Supabase",
+      "description": "管理 Supabase 项目，包括数据库、认证、存储及边缘函数",
+      "author": "Supabase",
+      "categories": ["backend", "database", "cloud"]
+    }
+  ]
+}

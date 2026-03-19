@@ -1,0 +1,9 @@
+{
+  "name": "claude-md-management",
+  "description": "用于维护和改进 CLAUDE.md 文件的工具——审计质量、捕获会话学习成果，并保持项目记忆的时效性。",
+  "version": "1.0.0",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  }
+}

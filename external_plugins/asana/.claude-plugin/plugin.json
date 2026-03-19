@@ -1,0 +1,19 @@
+{
+  "$schema": "https://claude.ai/schemas/plugin.json",
+  "name": "asana",
+  "version": "1.0.0",
+  "description": "将 Claude 与 Asana 任务管理集成，可创建任务、更新项目并追踪工作进度",
+  "author": "Anthropic",
+  "mcpServers": {
+    "asana": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-asana"
+      ],
+      "env": {
+        "ASANA_ACCESS_TOKEN": "${ASANA_ACCESS_TOKEN}"
+      }
+    }
+  }
+}

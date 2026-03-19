@@ -1,0 +1,8 @@
+{
+  "name": "learning-output-style",
+  "description": "互动学习模式，在决策节点请求有意义的代码贡献（模拟未发布的学习输出风格）",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  }
+}

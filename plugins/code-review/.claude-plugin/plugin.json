@@ -1,0 +1,8 @@
+{
+  "name": "code-review",
+  "description": "使用多个专业 Agent 并结合基于置信度的评分机制，对 Pull Request 进行自动化代码审查，有效过滤误报",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  }
+}
